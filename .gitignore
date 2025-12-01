@@ -1,0 +1,35 @@
+# Build outputs
+x64/
+x32/
+Debug/
+Release/
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.log
+*.tlog/
+*.lastbuildstate
+*.recipe
+*.FileListAbsolute.txt
+*.Build.CppClean.log
+
+# Visual Studio files
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
